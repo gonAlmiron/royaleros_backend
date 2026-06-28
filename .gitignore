@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.zip
+.env
+.env.local
+terraform/.terraform/
+terraform/terraform.tfstate
+terraform/terraform.tfstate.backup
+terraform/.terraform.lock.hcl
